@@ -1,13 +1,18 @@
-﻿.dart_tool/
+﻿# Flutter/Dart
+.dart_tool/
 .packages
 .pub-cache/
 build/
+# IDE
 .idea/
 .vscode/
 *.iml
+# Android
 android/.gradle/
 android/app/build/
+# iOS
 ios/Pods/
 ios/Runner.xcworkspace/
+# Misc
 .DS_Store
 *.log
