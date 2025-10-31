@@ -1,18 +1,33 @@
 ﻿# Flutter/Dart
+build/
 .dart_tool/
 .packages
 .pub-cache/
-build/
-# IDE
-.idea/
-.vscode/
-*.iml
-# Android
-android/.gradle/
+.flutter-plugins
+.flutter-plugins-dependencies
+
+# Android/iOS ağırları
 android/app/build/
-# iOS
 ios/Pods/
 ios/Runner.xcworkspace/
-# Misc
+
+# İde
+.vscode/
+.idea/
+*.iml
+
+# Sistem
 .DS_Store
-*.log
+Thumbs.db
+
+# NPM/Node varsa
+node_modules/
+
+# Keystore, sertifikat, gizli
+*.keystore
+*.jks
+*.p12
+*.pem
+*.key
+.env
+.env.*

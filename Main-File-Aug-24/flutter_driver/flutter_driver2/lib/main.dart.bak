@@ -1,0 +1,33 @@
+﻿import 'package:flutter/material.dart';
+import 'package:flutter_localizations/flutter_localizations.dart';
+import 'l10n/l10n.dart' as gen show S;
+
+// Giriş ekranı (sənin seçimin):
+import '';
+
+void main() {
+  WidgetsFlutterBinding.ensureInitialized();
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      debugShowCheckedModeBanner: false,
+
+      // Lokalizasiya
+      localizationsDelegates: const [
+        gen.S.delegate,
+        GlobalMaterialLocalizations.delegate,
+        GlobalCupertinoLocalizations.delegate,
+        GlobalWidgetsLocalizations.delegate,
+      ],
+      supportedLocales: const [Locale('tr'), Locale('az'), Locale('en')],
+
+      // Əsas giriş ekranı:
+      home: const (),
+    );
+  }
+}

@@ -1,0 +1,39 @@
+// ignore: unused_import
+import 'package:intl/intl.dart' as intl;
+import 'l10n.dart';
+
+// ignore_for_file: type=lint
+
+/// The translations for English (`en`).
+class SEn extends S {
+  SEn([String locale = 'en']) : super(locale);
+
+  @override
+  String get appTitle => 'Tagxi';
+
+  @override
+  String helloUser(String user) {
+    return 'Hello, $user!';
+  }
+
+  @override
+  String get changeLanguage => 'Change language';
+
+  @override
+  String get counter => 'Counter';
+
+  @override
+  String get increment => 'Increment';
+
+  @override
+  String itemsCount(num count) {
+    String _temp0 = intl.Intl.pluralLogic(
+      count,
+      locale: localeName,
+      other: '$count items',
+      one: '1 item',
+      zero: 'No items',
+    );
+    return '$_temp0';
+  }
+}

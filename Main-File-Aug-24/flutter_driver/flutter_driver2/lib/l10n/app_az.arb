@@ -1,0 +1,10 @@
+﻿{
+  "@@locale": "az",
+  "appTitle": "Tagxi",
+  "helloUser": "Salam, {user}!",
+  "@helloUser": { "description": "İstifadəçini adı ilə salamlayır", "placeholders": { "user": { "type": "String" } } },
+  "changeLanguage": "Dili dəyiş",
+  "counter": "Sayğac",
+  "increment": "Artır",
+  "itemsCount": "{count, plural, =0{Element yoxdur} =1{1 element} other{{count} element}}"
+}
